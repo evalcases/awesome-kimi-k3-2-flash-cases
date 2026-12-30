@@ -31,7 +31,7 @@ Kimi K3.2 Flash side by side with other models. Each comparison also appears in 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/watermill-kimi-deepseek-comparison"><img src="assets/thumbs/watermill-kimi-deepseek-comparison.jpg" width="200" alt="Watermill Scene by Kimi K3.2 Flash and DeepSeek V4.1 Flash"></a><br><a href="comparisons/watermill-kimi-deepseek-comparison.md">Watermill Scene by Kimi K3.2 Flash and DeepSeek V4.1 Flash</a> · 👍 91</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/watermill-kimi-deepseek-comparison"><img src="assets/thumbs/watermill-kimi-deepseek-comparison.jpg" width="200" alt="Watermill Scene by Kimi K3.2 Flash and DeepSeek V4.1 Flash"></a><br><a href="comparisons/watermill-kimi-deepseek-comparison.md">Watermill Scene by Kimi K3.2 Flash and DeepSeek V4.1 Flash</a> · 👍 92</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mushroom-diorama-kimi-vs-deepseek"><img src="assets/thumbs/mushroom-diorama-kimi-vs-deepseek.jpg" width="200" alt="Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash"></a><br><a href="comparisons/mushroom-diorama-kimi-vs-deepseek.md">Rainy Mushroom Diorama: Kimi K3.2 Flash vs DeepSeek V4.1 Flash</a> · 👍 69</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/miniature-waterfall-worlds-kimi-glm-comparison"><img src="assets/thumbs/miniature-waterfall-worlds-kimi-glm-comparison.jpg" width="200" alt="Two Models Generate Miniature Waterfall Worlds"></a><br><a href="comparisons/miniature-waterfall-worlds-kimi-glm-comparison.md">Two Models Generate Miniature Waterfall Worlds</a> · 👍 36</td>
 </tr>

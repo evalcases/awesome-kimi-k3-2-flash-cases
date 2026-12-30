@@ -9,7 +9,7 @@ A side-by-side comparison of the same watermill scene, labeled Kimi-K3.2-Flash o
 | Models | [Kimi K3.2 Flash](../README.md) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) |
-| Original post | 9.9k views · 91 likes · 3 reposts · 14 bookmarks · 22 replies (as of 2026-12-29) |
+| Original post | 9.9k views · 92 likes · 3 reposts · 14 bookmarks · 22 replies (as of 2026-12-30) |
 
 ## Side-by-side output
 
