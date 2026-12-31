@@ -14,7 +14,7 @@ A cinematic flight through a 3D reconstruction of imperial Beijing shows the For
 
 ## Output
 
-[![Imperial Beijing Recreated as a 3D Opening Sequence — watch on EvalCases](https://files.evalcases.com/cases/imperial-beijing-3d-opening-sequence/x-poster-07c04cb5efe0.jpg)](https://www.evalcases.com/cases/imperial-beijing-3d-opening-sequence)
+[![Imperial Beijing Recreated as a 3D Opening Sequence — watch on EvalCases](https://files.evalcases.com/cases/imperial-beijing-3d-opening-sequence/poster-e632f7c705a0.jpg)](https://www.evalcases.com/cases/imperial-beijing-3d-opening-sequence)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/imperial-beijing-3d-opening-sequence)
 
