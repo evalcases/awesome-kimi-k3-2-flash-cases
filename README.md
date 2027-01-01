@@ -20,8 +20,8 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/imperial-beijing-3d-opening-sequence"><img src="assets/thumbs/imperial-beijing-3d-opening-sequence.jpg" width="200" alt="Imperial Beijing Recreated as a 3D Opening Sequence"></a><br><a href="cases/imperial-beijing-3d-opening-sequence.md">Imperial Beijing Recreated as a 3D Opening Sequence</a> · 👍 500</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/solarpunk-city-multilevel-transport-airships"><img src="assets/thumbs/solarpunk-city-multilevel-transport-airships.jpg" width="200" alt="Vertical Solarpunk City with Airships and Layered Transport"></a><br><a href="cases/solarpunk-city-multilevel-transport-airships.md">Vertical Solarpunk City with Airships and Layered Transport</a> · 👍 410</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/imperial-beijing-3d-opening-sequence"><img src="assets/thumbs/imperial-beijing-3d-opening-sequence.jpg" width="200" alt="Imperial Beijing Recreated as a 3D Opening Sequence"></a><br><a href="cases/imperial-beijing-3d-opening-sequence.md">Imperial Beijing Recreated as a 3D Opening Sequence</a> · 👍 175</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/counter-strike-browser-remake-kimi"><img src="assets/thumbs/counter-strike-browser-remake-kimi.jpg" width="200" alt="Browser Remake of Counter-Strike"></a><br><a href="cases/counter-strike-browser-remake-kimi.md">Browser Remake of Counter-Strike</a> · 👍 52<br><small>Full prompt included</small></td>
 </tr>
 </table>

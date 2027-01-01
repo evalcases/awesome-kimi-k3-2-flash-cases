@@ -10,7 +10,7 @@ A cinematic flight through a 3D reconstruction of imperial Beijing shows the For
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Python |
 | Author | [@KimiProduct](https://x.com/KimiProduct) |
-| Original post | 5.7k views · 175 likes · 11 reposts · 18 bookmarks · 25 replies (as of 2026-12-31) |
+| Original post | 20k views · 500 likes · 20 reposts · 53 bookmarks · 49 replies (as of 2027-01-01) |
 
 ## Output
 
