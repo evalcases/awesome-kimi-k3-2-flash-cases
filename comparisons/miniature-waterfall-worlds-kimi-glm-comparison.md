@@ -9,7 +9,7 @@ Kimi K3.2 Flash and GLM 5.4 generate a miniature 3D waterfall landscape from the
 | Models | [Kimi K3.2 Flash](../README.md) vs [GLM-5.4](https://github.com/evalcases/awesome-glm-5-4-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 8.2k views · 39 likes · 2 reposts · 6 bookmarks · 23 replies (as of 2026-12-31) |
+| Original post | 8.3k views · 39 likes · 2 reposts · 6 bookmarks · 23 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
