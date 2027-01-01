@@ -9,7 +9,7 @@ A browser Counter-Strike remake with a menu, map selection, and a Dust II previe
 | Model | [Kimi K3.2 Flash](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@hungryturbo](https://x.com/hungryturbo) |
-| Original post | 4.5k views · 52 likes · 8 reposts · 14 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 4.5k views · 52 likes · 8 reposts · 14 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Prompt
 
