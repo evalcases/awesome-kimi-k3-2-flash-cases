@@ -10,7 +10,7 @@ A 3D solarpunk city spans ten districts, with multilayer transportation, elevate
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@KimiProduct](https://x.com/KimiProduct) |
-| Original post | 13k views · 410 likes · 25 reposts · 51 bookmarks · 23 replies (as of 2027-01-01) |
+| Original post | 14k views · 413 likes · 25 reposts · 52 bookmarks · 23 replies (as of 2027-01-01) |
 
 ## Output
 
