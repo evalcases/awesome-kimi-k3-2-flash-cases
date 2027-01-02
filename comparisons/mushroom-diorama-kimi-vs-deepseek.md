@@ -9,7 +9,7 @@ A stacked comparison shows two rainy mushroom dioramas, with Kimi K3.2 Flash abo
 | Models | [Kimi K3.2 Flash](../README.md) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@filicroval](https://x.com/filicroval) |
-| Original post | 5.7k views · 70 likes · 4 reposts · 16 bookmarks · 8 replies (as of 2027-01-01) |
+| Original post | 5.7k views · 71 likes · 4 reposts · 16 bookmarks · 8 replies (as of 2027-01-02) |
 
 ## Side-by-side output
 
